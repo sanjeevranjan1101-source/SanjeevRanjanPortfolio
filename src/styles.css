@@ -1,0 +1,186 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, sans-serif;
+  background: #eef2ff;
+  color: #0f172a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(99,102,241,0.14), transparent 30%),
+    linear-gradient(180deg, #eef2ff 0%, #f8fafc 100%);
+}
+
+button,
+a.button {
+  appearance: none;
+  border: none;
+  border-radius: 999px;
+  padding: 0.95rem 1.6rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+  text-decoration: none;
+}
+
+button:hover,
+a.button:hover {
+  transform: translateY(-1px);
+}
+
+button:focus-visible,
+a.button:focus-visible {
+  outline: 3px solid #c7d2fe;
+  outline-offset: 3px;
+}
+
+.profile-shell {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+}
+
+.profile-hero {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  grid-template-columns: minmax(0, 320px) 1fr;
+  margin-bottom: 2.5rem;
+}
+
+.profile-image-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.profile-image {
+  width: min(100%, 320px);
+  border-radius: 32px;
+  box-shadow: 0 30px 70px rgba(15, 23, 42, 0.12);
+  background: white;
+}
+
+.profile-copy {
+  padding: 1rem 0;
+}
+
+.section-label,
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(99,102,241,0.12);
+  color: #4f46e5;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  padding: 0.55rem 0.95rem;
+}
+
+.profile-copy h1 {
+  margin: 1rem 0 1rem;
+  font-size: clamp(2.5rem, 4vw, 3.75rem);
+  line-height: 1.02;
+}
+
+.bio,
+.profile-section p,
+.contact-card p {
+  max-width: 54rem;
+  line-height: 1.85;
+  color: #334155;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.75rem;
+}
+
+.button-primary {
+  background: #4338ca;
+  color: white;
+  box-shadow: 0 18px 40px rgba(67,56,202,0.16);
+}
+
+.button-secondary {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.profile-section {
+  margin-bottom: 2rem;
+}
+
+.section-header {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.profile-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin-bottom: 2rem;
+}
+
+.profile-card,
+.contact-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 1.5rem;
+  padding: 1.75rem;
+  box-shadow: 0 22px 58px rgba(15, 23, 42, 0.08);
+}
+
+.profile-card h3,
+.contact-card h2 {
+  margin: 0 0 1rem;
+}
+
+.profile-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.profile-card li {
+  padding: 0.85rem 1rem;
+  background: #f8fafc;
+  border-radius: 1rem;
+  color: #334155;
+}
+
+.contact-card {
+  text-align: center;
+}
+
+.contact-card h2 {
+  font-size: clamp(1.85rem, 3vw, 2.4rem);
+}
+
+.contact-card a.button {
+  display: inline-flex;
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 760px) {
+  .profile-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-copy h1 {
+    font-size: 2.5rem;
+  }
+}
