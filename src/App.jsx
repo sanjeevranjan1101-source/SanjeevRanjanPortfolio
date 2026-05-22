@@ -17,7 +17,7 @@ function App() {
           </p>
           <div className="profile-actions">
             <a href="#about" className="button button-primary">About me</a>
-            <a href="#contact" className="button button-secondary">Contact</a>
+            <a href="#contact" className="button button-secondary">Contact(TBD)</a>
           </div>
         </div>
       </section>
