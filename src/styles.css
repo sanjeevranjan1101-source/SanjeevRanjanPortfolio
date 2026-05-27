@@ -118,6 +118,11 @@ a.button:focus-visible {
 
 .profile-section {
   margin-bottom: 2rem;
+  padding: 2rem;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 1.75rem;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.06);
 }
 
 .section-header {
@@ -139,7 +144,7 @@ a.button:focus-visible {
   border: 1px solid #e2e8f0;
   border-radius: 1.5rem;
   padding: 1.75rem;
-  box-shadow: 0 22px 58px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.06);
 }
 
 .profile-card h3,
@@ -160,6 +165,20 @@ a.button:focus-visible {
   background: #f8fafc;
   border-radius: 1rem;
   color: #334155;
+}
+
+.profile-section ul,
+.profile-section ol {
+  margin: 0;
+  padding-left: 1.35rem;
+  color: #334155;
+}
+
+.profile-section li {
+  margin-bottom: 0.65rem;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
 }
 
 .contact-card {
